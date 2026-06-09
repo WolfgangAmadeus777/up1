@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react"
 
-const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQCS1Q"
+const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQD06O"
 const DELAY_BOTAO_MS = 165_000 // 2:45 minutos
 
 export default function VideoPage() {
